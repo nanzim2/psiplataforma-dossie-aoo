@@ -1,0 +1,19 @@
+@startuml
+|Ator autorizado|
+start
+:Selecionar paciente e horário;
+|Sistema|
+:Validar autorização, vínculo e disponibilidade;
+if (Reserva válida?) then (sim)
+  :Gravar reserva SOLICITADO em transação;
+  fork
+    :Criar aviso interno;
+  fork again
+    :Registrar auditoria;
+  end fork
+  :Confirmar sucesso;
+else (não)
+  :Exibir erro;
+endif
+stop
+@enduml

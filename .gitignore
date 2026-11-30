@@ -1,0 +1,13 @@
+# Arquivos temporários do Microsoft Word / LibreOffice
+~$*.doc*
+*.tmp
+*.bak
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de backup de ferramentas UML
+*.asta.bak
+*.mdj~

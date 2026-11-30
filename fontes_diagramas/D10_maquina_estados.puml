@@ -1,0 +1,11 @@
+@startuml
+[*] --> SOLICITADO : reservar [válido]
+SOLICITADO --> CONFIRMADO : confirmar()
+SOLICITADO --> CANCELADO : cancelar() / sinalizar tardio
+CONFIRMADO --> REALIZADO : realizar() [atendimento criado]
+CONFIRMADO --> FALTA : registrarFalta() [horário passou]
+CONFIRMADO --> CANCELADO : cancelar() / sinalizar tardio
+REALIZADO --> [*]
+FALTA --> [*]
+CANCELADO --> [*]
+@enduml

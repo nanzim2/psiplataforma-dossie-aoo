@@ -1,0 +1,41 @@
+@startuml
+object "pac1 : Paciente" as pac1 {
+  id = 201
+}
+object "psi1 : Psicologo" as psi1 {
+  id = 101
+  crp = FICTICIO
+}
+object "v1 : Vinculo" as v1 {
+  id = 301
+  fim = null
+}
+object "d1 : Disponibilidade" as d1 {
+  id = 401
+  inicio = 20/11 13:00
+  fim = 20/11 17:00
+}
+object "a1 : Agendamento" as a1 {
+  id = 501
+  inicio = 20/11 14:00
+  fim = 20/11 15:00
+  status = CONFIRMADO
+}
+object "u201 : Usuario" as u201 {
+  id = 201
+  status = ATIVO
+}
+object "n1 : Notificacao" as n1 {
+  id = 601
+  tipo = CONFIRMACAO
+  lida = false
+}
+
+pac1 -- v1
+psi1 -- v1
+psi1 -- d1
+v1 -- a1
+d1 -- a1
+a1 -- n1
+u201 -- n1
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+node "Dispositivo usuário\n<<executionEnvironment>> navegador" as Dev {
+  artifact "interface HTML/CSS/JS"
+}
+node "Servidor aplicação\n<<executionEnvironment>> JVM" as AppSrv {
+  artifact "psiplataforma.jar"
+}
+node "Servidor dados\n<<executionEnvironment>> MySQL" as DbSrv {
+  artifact "schema psiplataforma"
+}
+node "Armazenamento interno" as Backup {
+  artifact "backup cifrado"
+}
+
+Dev -- AppSrv : HTTPS / TLS 1.2+
+AppSrv -- DbSrv : JDBC / TLS • rede privada
+DbSrv -- Backup : cópia restrita
+@enduml

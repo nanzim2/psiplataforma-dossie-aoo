@@ -1,0 +1,16 @@
+@startuml
+actor "Usuário" as U
+participant "AuthController" as AC
+participant "Usuario" as User
+participant "AuditoriaService" as Aud
+
+U -> AC : 1: autenticar(login, senha)
+AC -> User : 2: verificarSenha(senha)
+User --> AC : 3: válida? / status
+AC -> Aud : 4: registrar(resultado)
+alt credencial válida e ATIVO
+  AC --> U : 5: sessão emitida
+else inválida ou bloqueado
+  AC --> U : 6: acesso negado
+end
+@enduml

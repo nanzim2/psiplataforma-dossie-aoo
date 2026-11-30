@@ -1,0 +1,76 @@
+@startuml
+abstract class Pessoa {
+  - id : Long
+  - nome : String
+  - cpf : String
+  - email : String
+  - telefone : String
+  + atualizarContato(email, telefone) : void
+}
+
+class Usuario {
+  - login : String
+  - senhaHash : String
+  - status : StatusUsuario
+  + verificarSenha(senha) : boolean
+  + alterarStatus(status) : void
+}
+
+class Psicologo {
+  - crp : String
+  - status : StatusCadastro
+  + atualizarPerfil(crp) : void
+  + definirArea(area) : void
+  + alterarSituacao(status) : void
+}
+
+class Paciente {
+  - dataNascimento : LocalDate
+  - status : StatusCadastro
+  + alterarSituacao(status) : void
+}
+
+class Cliente {
+  - status : StatusCadastro
+  + consultarAutorizacao(paciente) : boolean
+}
+
+class Perfil {
+  - id : Long
+  - nome : String
+  + possuiPermissao(codigo) : boolean
+}
+
+class Permissao {
+  - id : Long
+  - codigo : String
+  + identificar() : String
+}
+
+class AreaAtuacao {
+  - id : Long
+  - nome : String
+  + identificar() : String
+}
+
+class LogAuditoria {
+  - id : Long
+  - dataHora : LocalDateTime
+  - acao : String
+  - alvo : String
+  - ipOrigem : String
+  - resultado : String
+  + registrar() : void
+}
+
+Pessoa <|-- Usuario
+Pessoa <|-- Psicologo
+Pessoa <|-- Paciente
+Pessoa <|-- Cliente
+
+Usuario "0..*" -- "1..*" Perfil : atribuição
+Perfil "0..*" -- "1..*" Permissao
+Psicologo "0..*" o-- "1..*" AreaAtuacao : atua
+Usuario "0..1" -- "0..*" LogAuditoria : executante
+Cliente "0..1" -- "0..*" Paciente : responsável
+@enduml

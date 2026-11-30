@@ -1,0 +1,49 @@
+@startuml
+left to right direction
+actor "Usuário (abstrato)" as User
+actor "Administrador" as Admin
+actor "Atendente" as Atend
+actor "Psicólogo" as Psi
+actor "Cliente/Paciente" as Cli
+
+User <|-- Admin
+User <|-- Atend
+User <|-- Psi
+User <|-- Cli
+
+rectangle "PsiPlataforma" {
+  usecase "UC-001\nRealizar login" as UC01
+  usecase "UC-002\nGerenciar usuários e perfis" as UC02
+  usecase "UC-008\nConsultar auditoria e painel" as UC08
+  usecase "UC-004\nGerenciar cadastros e vínculos" as UC04
+  usecase "UC-005\nAgendar sessão" as UC05
+  usecase "UC-011\nManter disponibilidade e status" as UC11
+  usecase "UC-003\nManter perfil profissional" as UC03
+  usecase "UC-006\nRegistrar atendimento" as UC06
+  usecase "UC-007\nConsultar portal e avisos" as UC07
+  usecase "UC-009\nValidar reserva" as UC09
+  usecase "UC-010\nSinalizar cancelamento tardio" as UC10
+}
+
+User -- UC01
+Admin -- UC02
+Admin -- UC08
+Admin -- UC04
+Admin -- UC05
+Admin -- UC11
+
+Atend -- UC04
+Atend -- UC05
+Atend -- UC11
+
+Psi -- UC04
+Psi -- UC05
+Psi -- UC11
+Psi -- UC03
+Psi -- UC06
+
+Cli -- UC07
+
+UC05 ..> UC09 : <<include>>
+UC10 ..> UC11 : <<extend>>\n[cancela a < 24 h]
+@enduml

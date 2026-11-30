@@ -1,0 +1,16 @@
+@startuml
+rectangle ":Ator autorizado" as A
+rectangle ":AgendaController" as AC
+rectangle ":Vinculo" as V
+rectangle ":Disponibilidade" as D
+rectangle ":Agendamento" as Ag
+rectangle ":NotificacaoService" as NS
+rectangle ":AuditoriaService" as Aud
+
+A -> AC : 1: reservar()\n1.6: sucesso / erro
+AC -> V : 1.1: estaAtivo()
+AC -> D : 1.2: contem()
+AC -> Ag : 1.3 [válido]: reservar()
+AC -> NS : 1.4: publicarEvento()
+AC -> Aud : 1.5: registrar()
+@enduml

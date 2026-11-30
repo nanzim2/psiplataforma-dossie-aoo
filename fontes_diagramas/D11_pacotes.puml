@@ -1,0 +1,13 @@
+@startuml
+package "apresentacao" as pres
+package "controle" as ctrl
+package "aplicacao" as app
+package "dominio" as dom
+package "infraestrutura" as infra
+
+pres ..> ctrl : HTTP
+ctrl ..> app : usa
+app ..> dom : tipos
+infra ..> app : implementa contratos
+infra ..> dom : mapeia
+@enduml

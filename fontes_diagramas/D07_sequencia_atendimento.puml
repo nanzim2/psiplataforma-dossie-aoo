@@ -1,0 +1,19 @@
+@startuml
+actor "Psicólogo" as P
+participant "AtendimentoController" as AC
+participant "Agendamento" as Ag
+participant "Atendimento" as At
+participant "AuditoriaService" as Aud
+
+P -> AC : 1: registrar(agendamento)
+AC -> Ag : 2: consultarStatus()
+Ag --> AC : 3: status / vínculo
+alt confirmado e vínculo ativo
+  AC -> At : 4: registrar()
+  AC -> Ag : 5: realizar()
+  AC -> Aud : 6: registrar(sucesso)
+  AC --> P : 7: atendimento salvo
+else estado ou vínculo inválido
+  AC --> P : 8: rejeitar registro
+end
+@enduml

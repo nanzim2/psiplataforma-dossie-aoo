@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+actor "Administrador" as Admin
+actor "Psicólogo" as Psi
+actor "Atendente" as Atend
+actor "Cliente/Paciente" as Cli
+
+rectangle "PsiPlataforma\nIdentidade • administração • agenda\nAtendimento • notificações internas" as Sys
+
+Admin -- Sys : gestão / auditoria
+Psi -- Sys : perfil / agenda / atendimento
+Atend -- Sys : cadastros / agenda
+Cli -- Sys : consulta de avisos e agenda
+@enduml

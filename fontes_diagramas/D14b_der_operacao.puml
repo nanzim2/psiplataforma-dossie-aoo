@@ -1,0 +1,79 @@
+@startuml
+entity "tb_psicologo" as psi {
+  * id : BIGINT <<PK,FK>>
+  --
+  * crp : VARCHAR(25)
+  * status : VARCHAR(10)
+}
+
+entity "tb_paciente" as pac {
+  * id : BIGINT <<PK,FK>>
+  --
+  * data_nascimento : DATE
+  * status : VARCHAR(10)
+  cliente_id : BIGINT <<FK>>
+}
+
+entity "tb_disponibilidade" as disp {
+  * id : BIGINT <<PK>>
+  --
+  * psicologo_id : BIGINT <<FK>>
+  * inicio : DATETIME
+  * fim : DATETIME
+}
+
+entity "tb_vinculo" as vinc {
+  * id : BIGINT <<PK>>
+  --
+  * psicologo_id : BIGINT <<FK>>
+  * paciente_id : BIGINT <<FK>>
+  * inicio : DATETIME
+  fim : DATETIME
+}
+
+entity "tb_agendamento" as ag {
+  * id : BIGINT <<PK>>
+  --
+  * vinculo_id : BIGINT <<FK>>
+  * disponibilidade_id : BIGINT <<FK>>
+  * inicio : DATETIME
+  * fim : DATETIME
+  * status : VARCHAR(15)
+  * cancelamento_tardio : BOOLEAN
+}
+
+entity "tb_usuario" as usuario {
+  * id : BIGINT <<PK,FK>>
+  --
+  * login : VARCHAR(60)
+  * senha_hash : VARCHAR(255)
+  * status : VARCHAR(12)
+}
+
+entity "tb_notificacao" as notif {
+  * id : BIGINT <<PK>>
+  --
+  * usuario_id : BIGINT <<FK>>
+  * agendamento_id : BIGINT <<FK>>
+  * tipo : VARCHAR(20)
+  * data_hora : DATETIME
+  * lida : BOOLEAN
+}
+
+entity "tb_atendimento" as atend {
+  * id : BIGINT <<PK>>
+  --
+  * agendamento_id : BIGINT <<PK,FK>>
+  * data_registro : DATETIME
+  * ativo : BOOLEAN
+}
+
+psi ||--o{ disp
+psi ||--o{ vinc
+pac ||--o{ vinc
+disp ||--o{ ag
+vinc ||--o{ ag
+usuario ||--o{ notif
+ag ||--o{ notif
+ag ||--o| atend
+@enduml

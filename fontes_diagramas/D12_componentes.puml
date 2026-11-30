@@ -1,0 +1,38 @@
+@startuml
+component "Interface Web" as Web
+component "API MVC" as API
+component "Identidade / RBAC" as RBAC
+component "Cadastros e vínculos" as Cad
+component "Agenda / Atendimento" as Ag
+component "Auditoria" as Aud
+component "Persistência MySQL" as DB
+component "Notificações" as Notif
+
+interface "IAutorizacao" as IAuth
+interface "IVinculos" as IVinc
+interface "IRepositorio" as IRepo
+interface "IAuditoria" as IAud
+interface "IAvisos" as IAvisos
+
+Web ..> API : HTTPS / REST
+API ..> RBAC : chama
+API ..> Cad : chama
+API ..> Ag : chama
+API ..> Aud : chama
+API ..> Notif : chama
+
+RBAC -- IAuth : fornece
+Cad -- IVinc : fornece
+DB -- IRepo : fornece
+Aud -- IAud : fornece
+Notif -- IAvisos : fornece
+
+Cad ..> IRepo : requer
+Ag ..> IAuth : requer
+Ag ..> IVinc : requer
+Ag ..> IRepo : requer
+Ag ..> IAud : requer
+Ag ..> IAvisos : requer
+Aud ..> IRepo : requer
+Notif ..> IRepo : requer
+@enduml

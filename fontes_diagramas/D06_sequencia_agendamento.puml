@@ -1,0 +1,23 @@
+@startuml
+actor "Ator autorizado" as A
+participant "AgendaController" as AC
+participant "Vinculo" as V
+participant "Disponibilidade" as D
+participant "Agendamento" as Ag
+participant "NotificacaoService" as NS
+participant "AuditoriaService" as Aud
+
+A -> AC : 1: reservar(v, inicio, fim)
+AC -> V : 2: estaAtivo()
+V --> AC : 3: vínculo ativo?
+AC -> D : 4: contem(inicio, fim)
+D --> AC : 5: intervalo válido?
+alt autorização, vínculo, disponibilidade e ausência de conflito
+  AC -> Ag : 6: reservar()
+  AC -> NS : 7: publicarEvento()
+  AC -> Aud : 8: registrar(sucesso)
+  AC --> A : 9: sucesso (SOLICITADO)
+else inválido / conflito
+  AC --> A : 10: rejeitar reserva
+end
+@enduml

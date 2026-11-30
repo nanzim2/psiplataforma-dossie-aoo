@@ -1,0 +1,77 @@
+@startuml
+class Psicologo {
+  - crp : String
+  - status : StatusCadastro
+  + atualizarPerfil(crp) : void
+  + definirArea(area) : void
+  + alterarSituacao(status) : void
+}
+
+class Paciente {
+  - dataNascimento : LocalDate
+  - status : StatusCadastro
+  + alterarSituacao(status) : void
+}
+
+class Disponibilidade {
+  - id : Long
+  - inicio : LocalDateTime
+  - fim : LocalDateTime
+  + contem(inicio, fim) : boolean
+}
+
+class Vinculo {
+  - id : Long
+  - inicio : LocalDateTime
+  - fim : LocalDateTime?
+  + estaAtivo() : boolean
+  + encerrar(fim) : void
+}
+
+class Agendamento {
+  - id : Long
+  - inicio : LocalDateTime
+  - fim : LocalDateTime
+  - status : StatusAgendamento
+  - cancelamentoTardio : boolean
+  + consultarStatus() : StatusAgendamento
+  + reservar() : void
+  + confirmar() : void
+  + cancelar(agora) : void
+  + registrarFalta() : void
+  + realizar() : void
+}
+
+class Usuario {
+  - login : String
+  - senhaHash : String
+  - status : StatusUsuario
+  + verificarSenha(senha) : boolean
+  + alterarStatus(status) : void
+}
+
+class Notificacao {
+  - id : Long
+  - tipo : TipoAviso
+  - dataHora : LocalDateTime
+  - lida : boolean
+  + marcarLida() : void
+}
+
+class Atendimento {
+  - id : Long
+  - dataRegistro : LocalDateTime
+  - ativo : boolean
+  + registrar() : void
+  + inativar() : void
+}
+
+Psicologo "1" -- "0..*" Disponibilidade
+Psicologo "1" -- "0..*" Vinculo
+Paciente "1" -- "0..*" Vinculo
+Disponibilidade "1" -- "0..*" Agendamento
+Vinculo "1" -- "0..*" Agendamento
+Usuario "1" -- "0..*" Notificacao : destinatário
+Agendamento "1" -- "0..*" Notificacao
+Agendamento "1" *-- "0..1" Atendimento
+@enduml

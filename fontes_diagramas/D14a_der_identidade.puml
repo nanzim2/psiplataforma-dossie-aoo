@@ -1,0 +1,96 @@
+@startuml
+entity "tb_pessoa" as pessoa {
+  * id : BIGINT <<PK>>
+  --
+  * nome : VARCHAR(100)
+  * cpf : CHAR(11) <<UQ>>
+  * email : VARCHAR(150) <<UQ>>
+  telefone : VARCHAR(20)
+}
+
+entity "tb_usuario" as usuario {
+  * id : BIGINT <<PK,FK>>
+  --
+  * login : VARCHAR(60) <<UQ>>
+  * senha_hash : VARCHAR(255)
+  * status : VARCHAR(12)
+}
+
+entity "tb_perfil" as perfil {
+  * id : BIGINT <<PK>>
+  --
+  * nome : VARCHAR(50) <<UQ>>
+}
+
+entity "tb_permissao" as permissao {
+  * id : BIGINT <<PK>>
+  --
+  * codigo : VARCHAR(60) <<UQ>>
+}
+
+entity "tb_usuario_perfil" as up {
+  * usuario_id : BIGINT <<PK,FK>>
+  * perfil_id : BIGINT <<PK,FK>>
+}
+
+entity "tb_perfil_permissao" as pp {
+  * perfil_id : BIGINT <<PK,FK>>
+  * permissao_id : BIGINT <<PK,FK>>
+}
+
+entity "tb_psicologo" as psi {
+  * id : BIGINT <<PK,FK>>
+  --
+  * crp : VARCHAR(25) <<UQ>>
+  * status : VARCHAR(10)
+}
+
+entity "tb_area_atuacao" as area {
+  * id : BIGINT <<PK>>
+  --
+  * nome : VARCHAR(80) <<UQ>>
+}
+
+entity "tb_psicologo_area" as pa {
+  * psicologo_id : BIGINT <<PK,FK>>
+  * area_id : BIGINT <<PK,FK>>
+}
+
+entity "tb_cliente" as cli {
+  * id : BIGINT <<PK,FK>>
+  --
+  * status : VARCHAR(10)
+}
+
+entity "tb_paciente" as pac {
+  * id : BIGINT <<PK,FK>>
+  --
+  * data_nascimento : DATE
+  * status : VARCHAR(10)
+  cliente_id : BIGINT <<FK>>
+}
+
+entity "tb_log_auditoria" as log {
+  * id : BIGINT <<PK>>
+  --
+  usuario_id : BIGINT <<FK>>
+  * data_hora : DATETIME
+  * acao : VARCHAR(60)
+  * alvo : VARCHAR(80)
+  * ip_origem : VARCHAR(45)
+  * resultado : VARCHAR(30)
+}
+
+pessoa ||--o| usuario
+pessoa ||--o| psi
+pessoa ||--o| cli
+pessoa ||--o| pac
+usuario ||--o{ up
+perfil ||--o{ up
+perfil ||--o{ pp
+permissao ||--o{ pp
+usuario |o--o{ log
+psi ||--o{ pa
+area ||--o{ pa
+cli |o--o{ pac
+@enduml
