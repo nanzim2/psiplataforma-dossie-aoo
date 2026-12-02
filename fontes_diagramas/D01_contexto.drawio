@@ -1,0 +1,63 @@
+<mxfile host="Electron">
+  <diagram name="01_Contexto" id="0">
+    <mxGraphModel dx="988" dy="404" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="757" pageHeight="357" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" parent="1" style="whiteSpace=wrap;html=0;fontSize=14;fontFamily=Times New Roman;labelBorderColor=none;fontColor=#000000;" value="«ator»&#xa;Administrador" vertex="1">
+          <mxGeometry height="50.4" width="134.39664" x="28.701679999999996" y="20.999999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="whiteSpace=wrap;html=0;fontSize=14;fontFamily=Times New Roman;labelBorderColor=none;fontColor=#000000;" value="«ator»&#xa;Psicólogo" vertex="1">
+          <mxGeometry height="50.4" width="97.99977599999998" x="46.900112" y="109.19999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="whiteSpace=wrap;html=0;fontSize=14;fontFamily=Times New Roman;labelBorderColor=none;fontColor=#000000;" value="«ator»&#xa;Atendente" vertex="1">
+          <mxGeometry height="50.4" width="106.40448" x="42.69775999999999" y="197.4" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="whiteSpace=wrap;html=0;fontSize=14;fontFamily=Times New Roman;labelBorderColor=none;fontColor=#000000;" value="«ator»&#xa;Cliente/Paciente" vertex="1">
+          <mxGeometry height="50.4" width="149.79888" x="21.000559999999993" y="285.59999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="whiteSpace=wrap;html=0;fontSize=14;rounded=0;fontFamily=Times New Roman;fontColor=#000000;" value="PsiPlataforma&#xa;Identidade • administração • agenda&#xa;Atendimento • notificações internas" vertex="1">
+          <mxGeometry height="67.200336" width="312.19775999999996" x="424.20111999999995" y="145.599832" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="n0" style="html=0;rounded=0;fontColor=#000000;fontSize=12;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;endArrow=none;fontFamily=Times New Roman;" target="n4" value="gestão / auditoria">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="249.59199999999998" y="86.184" />
+              <mxPoint x="390.59999999999997" y="123.19999999999999" />
+              <mxPoint x="390.59999999999997" y="123.19999999999999" />
+              <mxPoint x="390.59999999999997" y="123.19999999999999" />
+              <mxPoint x="425.68399999999997" y="133.62999999999997" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n1" style="html=0;rounded=0;fontColor=#000000;fontSize=12;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;endArrow=none;fontFamily=Times New Roman;" target="n4" value="perfil / agenda / atendimento">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="209.72" y="144.85799999999998" />
+              <mxPoint x="327.43199999999996" y="155.80599999999998" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n2" style="html=0;rounded=0;fontColor=#000000;fontSize=12;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;endArrow=none;fontFamily=Times New Roman;" target="n4" value="cadastros / agenda">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="214.60599999999997" y="212.0286" />
+              <mxPoint x="329.56" y="201.67000000000002" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n3" style="html=0;rounded=0;fontColor=#000000;fontSize=12;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;endArrow=none;fontFamily=Times New Roman;" target="n4" value="consulta de avisos e agenda">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257.81" y="269.4258" />
+              <mxPoint x="390.59999999999997" y="235.2" />
+              <mxPoint x="390.59999999999997" y="235.2" />
+              <mxPoint x="390.59999999999997" y="235.2" />
+              <mxPoint x="425.68399999999997" y="224.76579999999998" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

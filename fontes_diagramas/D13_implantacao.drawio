@@ -1,0 +1,72 @@
+<mxfile host="Electron">
+  <diagram name="13_Implantacao" id="0">
+    <mxGraphModel dx="1356" dy="701" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="356" pageHeight="554" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-11" edge="1" parent="1" source="nr7ewNlVy2enoL3qd3fw-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;fontFamily=Times New Roman;" target="nr7ewNlVy2enoL3qd3fw-8" value="HTTPS / TLS 1.2+">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-5" parent="1" style="verticalAlign=top;align=left;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt; Dispoitivo usuário" vertex="1">
+          <mxGeometry height="176.2" width="206" x="404" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-6" parent="nr7ewNlVy2enoL3qd3fw-5" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt; navegador" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="170" as="geometry">
+            <mxPoint x="16" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-7" parent="nr7ewNlVy2enoL3qd3fw-5" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; interface HTML/CSS/JS" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="170" as="geometry">
+            <mxPoint x="16" y="110" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-8" parent="1" style="verticalAlign=top;align=left;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;server&amp;gt;&amp;gt; Servidor aplicação" vertex="1">
+          <mxGeometry height="176.2" width="206" x="404" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-9" parent="nr7ewNlVy2enoL3qd3fw-8" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt; JVM" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="170" as="geometry">
+            <mxPoint x="16" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-10" parent="nr7ewNlVy2enoL3qd3fw-8" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; psiplataforma.jar" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="170" as="geometry">
+            <mxPoint x="16" y="110" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-12" parent="1" style="verticalAlign=top;align=left;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;server&amp;gt;&amp;gt; Servidor dados" vertex="1">
+          <mxGeometry height="176.2" width="206" x="764" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-13" parent="nr7ewNlVy2enoL3qd3fw-12" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt; MySQL" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="170" as="geometry">
+            <mxPoint x="16" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-14" parent="nr7ewNlVy2enoL3qd3fw-12" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; schema psiplataforma" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="140" as="geometry">
+            <mxPoint x="16" y="110" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-16" edge="1" parent="1" source="nr7ewNlVy2enoL3qd3fw-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;fontFamily=Times New Roman;" target="nr7ewNlVy2enoL3qd3fw-12" value="JDBC / TLS - rede privada">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="517" y="196" as="sourcePoint" />
+            <mxPoint x="517" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-18" parent="1" style="verticalAlign=top;align=left;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;storage&amp;gt;&amp;gt; Armazenamento intertno" vertex="1">
+          <mxGeometry height="120" width="183" x="775.5" y="38.1" as="geometry" />
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-20" parent="nr7ewNlVy2enoL3qd3fw-18" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fontFamily=Times New Roman;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; backup cifrado" vertex="1">
+          <mxGeometry height="50.4" relative="1" width="100" as="geometry">
+            <mxPoint x="13" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr7ewNlVy2enoL3qd3fw-21" edge="1" parent="1" source="nr7ewNlVy2enoL3qd3fw-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;fontFamily=Times New Roman;" target="nr7ewNlVy2enoL3qd3fw-18" value="cópia restrita">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="328" as="sourcePoint" />
+            <mxPoint x="797" y="328" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,67 @@
+<mxfile host="Electron">
+  <diagram name="11_Pacotes" id="0">
+    <mxGraphModel dx="1042" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1012" pageHeight="204" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l8WGU-LCcStNZAxxyThW-10" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-4" value="HTTP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-3" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;fontFamily=Times New Roman;" value="apresentacao" vertex="1">
+          <mxGeometry height="80" width="150" x="1012" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-4" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;fontFamily=Times New Roman;" value="controle" vertex="1">
+          <mxGeometry height="80" width="150" x="1012" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-5" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;fontFamily=Times New Roman;" value="aplicacao" vertex="1">
+          <mxGeometry height="80" width="150" x="1170" y="-1.7763568394002505e-15" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-6" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;fontFamily=Times New Roman;" value="contratos" vertex="1">
+          <mxGeometry height="80" width="150" x="1170" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-8" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;fontFamily=Times New Roman;" value="dominio" vertex="1">
+          <mxGeometry height="80" width="150" x="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-9" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;fontFamily=Times New Roman;" value="infraestrutura" vertex="1">
+          <mxGeometry height="80" width="150" x="1368" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-11" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="54" as="sourcePoint" />
+            <mxPoint x="1250" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-12" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1370" y="57" as="sourcePoint" />
+            <mxPoint x="1450" y="59" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-13" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-6" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-8" value="tipos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1600" y="67" as="sourcePoint" />
+            <mxPoint x="1680" y="73" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-14" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1830" y="80" as="sourcePoint" />
+            <mxPoint x="1760" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-15" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1600" y="80" as="sourcePoint" />
+            <mxPoint x="1670" y="99" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l8WGU-LCcStNZAxxyThW-16" edge="1" parent="1" source="l8WGU-LCcStNZAxxyThW-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;fontFamily=Times New Roman;" target="l8WGU-LCcStNZAxxyThW-8" value="mapeia">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1603" y="151" as="sourcePoint" />
+            <mxPoint x="1630" y="143" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
